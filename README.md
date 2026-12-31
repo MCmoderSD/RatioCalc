@@ -72,7 +72,7 @@ docs/                 concept, logic, design and architecture docs
 
 ## License
 
-[BSD 3-Clause](LICENSE) © 2026 Seraphin Berger
+[BSD 3-Clause](LICENSE) © 2027 Seraphin Berger
 
 ## Disclaimer
 
